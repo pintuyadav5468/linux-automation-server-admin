@@ -1,0 +1,4 @@
+0 1 * * * /path/to/backup_home.sh
+*/5 * * * * /path/to/disk_monitor.sh
+*/10 * * * * /path/to/cpu_monitor.sh
+
